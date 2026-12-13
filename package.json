@@ -4,8 +4,7 @@
   "description": "",
   "author": "",
   "private": true,
-  "license": "UNLICENSED",
-  "type": "module",
+  "license": "UNLICENSED", 
   "scripts": {
     "build": "nest build",
     "deploy": "nest deploy",

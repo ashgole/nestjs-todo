@@ -1,7 +1,8 @@
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
-import { TodoValidationPipe } from './todo/pipes/validation.pipe';
-import { HttpExceptionFilter } from './todo/filters/http-exception.filter';
+import { HttpExceptionFilter } from './todo/filters/http-exception/http-exception.filter';
+import { TodoValidationPipe } from './todo/pipe/validation/validation.pipe';
+ 
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);

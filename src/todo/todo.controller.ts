@@ -5,7 +5,9 @@ import {
 
 import { TodoService } from './todo.service';
 import { CreateTodoDto } from './dto/create-todo.dto';
-import { AuthGuard } from './guards/auth.guard';
+import { AuthGuard } from './guards/auth/auth.guard';
+import { UpdateTodoDto } from './dto/update-todo.dto';
+ 
 
 @Controller('todos')
 @UseGuards(AuthGuard)

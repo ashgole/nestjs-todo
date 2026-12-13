@@ -1,10 +1,12 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { CreateTodoDto } from './dto/create-todo.dto';
 import { UpdateTodoDto } from './dto/update-todo.dto';
+import { Todo } from './interfaces/todo.interface';
 
+ 
 @Injectable()
 export class TodoService {
-  private todos = [];
+  private todos: Todo[] = [];
   private idCounter = 1;
 
   create(dto: CreateTodoDto) {
