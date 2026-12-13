@@ -3,6 +3,7 @@ import { createObserveModule } from '@nestjs/observe';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { TaskModule } from './task/task.module.js';
+import { TodoModule } from './todo/todo.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -17,6 +18,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       serviceId: 'todo',
     }),
     TaskModule,
+    TodoModule,
   ],
   controllers: [AppController],
   providers: [AppService],

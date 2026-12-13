@@ -1,15 +1,15 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { TaskController } from './task.controller.js';
+import { TodoController } from './todo.controller.js';
 
-describe('TaskController', () => {
-  let controller: TaskController;
+describe('TodoController', () => {
+  let controller: TodoController;
 
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
-      controllers: [TaskController],
+      controllers: [TodoController],
     }).compile();
 
-    controller = module.get<TaskController>(TaskController);
+    controller = module.get<TodoController>(TodoController);
   });
 
   it('should be defined', () => {
